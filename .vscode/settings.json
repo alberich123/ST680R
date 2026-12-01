@@ -1,0 +1,34 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "idf.espIdfPath": "/home/schneider/esp/esp-idf",
+  "idf.pythonInstallPath": "/home/schneider/.espressif/python_env/idf6.0_py3.12_env/bin/python",
+  "idf.openOcdConfigs": [
+    "board/esp32c6-builtin.cfg"
+  ],
+  "idf.port": "/dev/ttyACM0",
+  "idf.toolsPath": "/home/schneider/.espressif",
+  "idf.customExtraVars": {
+    "IDF_TARGET": "esp32c6"
+  },
+  "clangd.path": "/home/schneider/.espressif/tools/esp-clang/esp-19.1.2_20250312/esp-clang/bin/clangd",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=/home/schneider/.espressif/tools/riscv32-esp-elf/esp-15.1.0_20250607/riscv32-esp-elf/bin/riscv32-esp-elf-gcc",
+    "--compile-commands-dir=${workspaceFolder}/build"
+  ],
+  "idf.flashType": "JTAG",
+  "idf.monitorPort": "/dev/ttyACM0",
+  "files.associations": {
+    "ledc.h": "c",
+    "iostream": "c",
+    "istream": "c",
+    "streambuf": "c",
+    "*.inc": "c",
+    "cmath": "c",
+    "complex": "c",
+    "random": "c",
+    "time.h": "c",
+    "esp_tls.h": "c"
+  },
+  "idf.currentSetup": "/home/schneider/esp/esp-idf"
+}
